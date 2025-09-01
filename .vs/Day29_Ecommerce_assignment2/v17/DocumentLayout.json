@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\filters\\globalexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:filters\\globalexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\filters\\authenticationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:filters\\authenticationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\services\\loggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:services\\loggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|e:\\week 5 dotnetcore recap\\day29_ecommerce_assignment2\\services\\iloggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57363CC0-0D7A-4232-9A4E-B734207612E6}|Day29_Ecommerce_assignment2.csproj|solutionrelative:services\\iloggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T00:34:05.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Index.cshtml",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T00:32:53.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T00:32:09.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:30:51.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:30:12.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:28:03.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GlobalExceptionFilter.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Filters\\GlobalExceptionFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\GlobalExceptionFilter.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Filters\\GlobalExceptionFilter.cs",
+              "RelativeToolTip": "Filters\\GlobalExceptionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:26:34.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthenticationFilter.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Filters\\AuthenticationFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\AuthenticationFilter.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Filters\\AuthenticationFilter.cs",
+              "RelativeToolTip": "Filters\\AuthenticationFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:25:31.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoggingFilter.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Filters\\LoggingFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\LoggingFilter.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Filters\\LoggingFilter.cs",
+              "RelativeToolTip": "Filters\\LoggingFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:24:44.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:24:08.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Services\\IAuthService.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:23:38.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoggingService.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Services\\LoggingService.cs",
+              "RelativeDocumentMoniker": "Services\\LoggingService.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Services\\LoggingService.cs",
+              "RelativeToolTip": "Services\\LoggingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:22:47.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ILoggingService.cs",
+              "DocumentMoniker": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Services\\ILoggingService.cs",
+              "RelativeDocumentMoniker": "Services\\ILoggingService.cs",
+              "ToolTip": "E:\\week 5 dotnetcore recap\\Day29_Ecommerce_assignment2\\Services\\ILoggingService.cs",
+              "RelativeToolTip": "Services\\ILoggingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:21:43.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
